@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1740758523 source:c:\users\mages\onedrive\documents\programming\project x\question2\main.cpp
+	<iostream>
+
+1740763531 source:c:\users\mages\onedrive\documents\programming\project x\question2\lottolite.cpp
+	<iostream>
+	<ctime>
+
